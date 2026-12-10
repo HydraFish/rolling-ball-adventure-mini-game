@@ -4,15 +4,6 @@ A 3D rolling ball game built with **C++, OpenGL, and GLUT** for the **Graphics a
 
 Guide the ball through an interactive arena, collect every key, and reach the finish line before time runs out. Clicking the terrain raises part of the surface to influence the ball's movement.
 
-## Screenshots
-
-### Starting screen
-
-<img src="screenshots/start.png" alt="Rolling Ball Adventure starting screen" width="760">
-
-### Gameplay
-
-<img src="screenshots/gameplay.png" alt="Rolling Ball Adventure gameplay" width="760">
 
 ## Features
 
@@ -64,6 +55,16 @@ Collect all keys scattered across the arena, then guide the ball to the finish b
 The source code requires a C++ compiler and the OpenGL, GLU, and GLUT/FreeGLUT libraries. Use a Windows C++ development environment configured with those libraries and the included `Makefile.win`.
 
 Keep the `BMP/` directory alongside the game when running it so its textures can be found. The repository also includes Windows executable files; they may require the appropriate runtime libraries on your machine.
+
+## Screenshots
+
+### Starting screen
+
+<img src="screenshots/start.png" alt="Rolling Ball Adventure starting screen" width="760">
+
+### Gameplay
+
+<img src="screenshots/gameplay.png" alt="Rolling Ball Adventure gameplay" width="760">
 
 ## Credits
 
