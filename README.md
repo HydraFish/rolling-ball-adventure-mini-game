@@ -1,82 +1,70 @@
-# Ball Ngglinding — Tugas Besar GTI
+# Rolling Ball Adventure
 
-Mini-game 3D berbasis **C++**, **OpenGL**, dan **GLUT** yang dikembangkan sebagai Tugas Besar Grafika Komputer.
+A 3D rolling ball game built with **C++, OpenGL, and GLUT** for the **Graphics and Interactive Techniques** course project.
 
-Pemain mengendalikan lingkungan permainan untuk membantu bola melewati berbagai rintangan, mengumpulkan seluruh kunci, dan mencapai garis finish sebelum waktu habis.
+Guide the ball through an interactive arena, collect every key, and reach the finish line before time runs out. Clicking the terrain raises part of the surface to influence the ball's movement.
 
-## Fitur
+## Screenshots
 
-- Arena permainan berbentuk grid 3D
-- Bola dengan pergerakan dan simulasi fisika sederhana
-- Permukaan arena yang dapat dinaikkan menggunakan mouse
-- Kunci yang harus dikumpulkan
-- Dinding dan rintangan bergerak
-- Area oli yang memengaruhi pergerakan bola
-- Garis finish
-- Batas waktu permainan
-- Kondisi menang dan game over
-- Menu utama dan halaman petunjuk kontrol
-- Tekstur BMP untuk lingkungan permainan
+### Starting screen
 
-## Tujuan Permainan
+<img src="screenshots/start.png" alt="Rolling Ball Adventure starting screen" width="760">
 
-Kumpulkan semua kunci yang tersebar di arena, kemudian arahkan bola menuju garis finish sebelum waktu permainan habis.
+### Gameplay
 
-Bola tidak boleh keluar dari arena atau jatuh dari permukaan permainan.
+<img src="screenshots/gameplay.png" alt="Rolling Ball Adventure gameplay" width="760">
 
-## Kontrol
+## Features
 
-| Tombol | Fungsi |
-|---|---|
-| `S` | Memulai permainan |
-| `K` | Membuka petunjuk kontrol |
-| `C` | Kembali ke menu utama dari halaman kontrol |
-| `↑` / `↓` | Menggerakkan kamera maju atau mundur |
-| `←` / `→` | Memutar arah kamera |
-| Klik kiri mouse | Membuat tonjolan pada permukaan arena |
-| `R` | Mengulang permainan dari layar hasil |
-| `M` | Kembali ke menu utama dari layar hasil |
-| `Q` | Keluar dari permainan |
+- A 3D grid-based arena with textured surfaces
+- Ball movement and simple physics
+- Terrain that can be raised with a mouse click
+- Collectible keys and a finish line
+- Walls, moving obstacles, and an oil area that affects movement
+- A countdown timer, win condition, and game-over screen
+- A main menu and an in-game controls screen
 
-## Teknologi
+## Objective
+
+Collect all keys scattered across the arena, then guide the ball to the finish before the timer expires. Keep the ball on the playable surface.
+
+## Controls
+
+| Input | Action |
+| --- | --- |
+| `S` | Start the game from the main menu |
+| `K` | Open the controls screen |
+| `C` | Return to the main menu from the controls screen |
+| `↑` / `↓` | Move the camera forward or backward |
+| `←` / `→` | Rotate the camera |
+| Left mouse click | Raise part of the arena surface |
+| `R` | Restart from the result screen |
+| `M` | Return to the main menu from the result screen |
+| `Q` | Quit the game |
+
+## Technology
 
 - C++
-- OpenGL
-- GLUT/FreeGLUT
-- GLU
-- Tekstur bitmap (`.bmp`)
+- OpenGL, GLU, and GLUT/FreeGLUT
+- BMP textures
 
-## Struktur Proyek
+## Project structure
 
-```text
-Tugas_Besar_GTI/
-├── BMP/             # Tekstur permainan
-├── main.cpp         # Loop utama, state, terrain, dan antarmuka
-├── Object.cpp       # Bola, kunci, dinding, oli, dan kayu
-├── Object.h         # Struktur data dan deklarasi objek
-├── Kamera.cpp       # Pergerakan dan rotasi kamera
-├── Kamera.h         # Deklarasi kamera
-├── BmpLoader.h      # Pemuatan tekstur BMP
-└── Makefile.win     # Konfigurasi build Windows
-```
+| Path | Purpose |
+| --- | --- |
+| `main.cpp` | Main loop, game state, terrain, and interface |
+| `Object.cpp` / `Object.h` | Game objects and their definitions |
+| `Kamera.cpp` / `Kamera.h` | Camera movement and rotation |
+| `BmpLoader.h` | BMP texture loading |
+| `BMP/` | Game textures |
+| `Makefile.win` | Windows build configuration |
 
-## Menjalankan Proyek
+## Running the project
 
-Proyek memerlukan compiler C++ serta library OpenGL, GLU, dan GLUT/FreeGLUT.
+The source code requires a C++ compiler and the OpenGL, GLU, and GLUT/FreeGLUT libraries. Use a Windows C++ development environment configured with those libraries and the included `Makefile.win`.
 
-Pastikan folder `BMP` tetap berada pada lokasi yang sama dengan program ketika dijalankan agar semua tekstur dapat dimuat.
+Keep the `BMP/` directory alongside the game when running it so its textures can be found. The repository also includes Windows executable files; they may require the appropriate runtime libraries on your machine.
 
-Untuk pengguna Windows, proyek dapat dibuka menggunakan IDE atau compiler yang mendukung OpenGL dan GLUT. Konfigurasi build yang digunakan proyek juga tersedia dalam `Makefile.win`.
+## Credits
 
-## Kredit dan Kontribusi
-
-Proyek ini dikembangkan secara kolaboratif sebagai Tugas Besar Grafika Komputer.
-
-- **Repository asli:** [franx-hlmmm/Tugas_Besar_GTI](https://github.com/franx-hlmmm/Tugas_Besar_GTI)
-- **Pemilik repository asli:** [franx-hlmmm](https://github.com/franx-hlmmm)
-
-Fork ini disimpan oleh [HydraFish](https://github.com/HydraFish) sebagai dokumentasi dan portofolio proyek kelompok. Hak dan kredit atas kontribusi masing-masing tetap dimiliki oleh pembuatnya.
-
-## Catatan
-
-Repository ini merupakan fork dari repository asli dan bukan klaim bahwa seluruh proyek dibuat oleh satu orang.
+This is a **collaborative course project**. This repository is a fork of [franx-hlmmm/Tugas_Besar_GTI](https://github.com/franx-hlmmm/Tugas_Besar_GTI), maintained here by [HydraFish](https://github.com/HydraFish) as a record of the team's work. The fork does not imply that one person created the entire game.
