@@ -67,4 +67,4 @@ Keep the `BMP/` directory alongside the game when running it so its textures can
 
 ## Credits
 
-This is a **collaborative course project**. This repository is a fork of [franx-hlmmm/Tugas_Besar_GTI](https://github.com/franx-hlmmm/Tugas_Besar_GTI), maintained here by [HydraFish](https://github.com/HydraFish) as a record of the team's work. The fork does not imply that one person created the entire game.
+This is a **collaborative course project**. This repository is a fork of [franx-hlmmm/Tugas_Besar_GTI](https://github.com/franx-hlmmm/Tugas_Besar_GTI), maintained here by [HydraFish](https://github.com/HydraFish) as a record of the team's work.
